@@ -1,0 +1,15 @@
+# Eclipse
+bin/
+.metadata/
+*.launch
+
+# Java
+*.class
+*.jar
+!lib/*.jar
+hs_err_pid*
+replay_pid*
+
+# OS
+.DS_Store
+Thumbs.db
